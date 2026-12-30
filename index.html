@@ -3,57 +3,195 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy</title>
-  <meta name="description" content="Privacy Policy for mobile applications.">
+  <title>Privacy Policy — foreverforever</title>
+  <meta name="description" content="Privacy Policy for Google Play mobile applications published by foreverforever (YA-JEN CHEN), including P2P File Sync - Secure Sync.">
   <link rel="stylesheet" href="./index.css">
 </head>
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: <time datetime="2026-12-29">December 29, 2026</time></p>
+    <p class="updated">Effective &amp; Last Updated: <time datetime="2026-12-30">December 30, 2026</time></p>
+
+    <div class="meta-card">
+      <p><strong>Developer / Publisher:</strong> foreverforever (YA-JEN CHEN)</p>
+      <p><strong>Privacy Contact Email:</strong> <a href="mailto:yarencheng@gmail.com">yarencheng@gmail.com</a></p>
+    </div>
 
     <section>
-      <h2>1. Overview</h2>
+      <h2>1. Developer &amp; Covered Applications</h2>
       <p>
-        This Privacy Policy applies to mobile applications that link to this page ("the App").
+        This Privacy Policy applies to all mobile applications developed, operated, and published
+        on Google Play by <strong>foreverforever</strong> (<strong>YA-JEN CHEN</strong>)
+        (&ldquo;Developer,&rdquo; &ldquo;we,&rdquo; or &ldquo;us&rdquo;) that link to or
+        reference this page (collectively, &ldquo;the Apps&rdquo; or &ldquo;the App&rdquo;).
+      </p>
+      <p>
+        This policy covers current and future mobile releases published under the
+        <strong>foreverforever</strong> Google Play developer account, including:
+      </p>
+      <ul>
+        <li>
+          <strong>P2P File Sync - Secure Sync</strong>
+          (<strong>P2P File Sync - 點對點加密傳檔</strong>, package
+          <code>com.yarencheng.p2pfilesync</code>)
+        </li>
+        <li>
+          <strong>Hello World</strong> (package <code>com.yarencheng.androidhelloworld</code>)
+        </li>
+        <li>
+          <strong>Counter</strong> (package <code>com.yarencheng.counter</code>)
+        </li>
+        <li>
+          Any other utility, productivity, or mobile applications published on Google Play by
+          <strong>foreverforever</strong>.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Personal Information, No Account Registration &amp; No Advertising</h2>
+      <p>
+        The Apps require no user account registration, serve no advertisements, and strip or
+        disable the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>).
+        We do not collect personally identifiable profile data such as your name, phone number,
+        contacts, precise location, or microphone recordings, and we never sell or share user
+        data for advertising or marketing purposes.
       </p>
     </section>
 
     <section>
-      <h2>2. Personal Information</h2>
+      <h2>3. Device Permissions &amp; Feature-Specific Data Handling</h2>
       <p>
-        The App requires no account registration, displays no advertisements, does not access
-        the Android Advertising ID, and does not collect personally identifiable information
-        (such as name, email address, phone number, contacts, location, photos, camera, or
-        microphone data).
+        Individual Apps only request device permissions required for user-initiated features.
+        When present in an App, those permissions and features are handled as follows:
+      </p>
+      <ul>
+        <li>
+          <strong>Files &amp; Peer-to-Peer Transfer (Android Storage Access Framework):</strong>
+          User-selected folders and files are accessed locally on your device and transferred
+          directly device-to-device using authenticated end-to-end encryption
+          (<code>ML-KEM</code> + <code>AES-256-GCM</code> / <code>ChaCha20-Poly1305</code>).
+          File contents, filenames, and folder paths are never uploaded to or stored on any
+          developer server.
+        </li>
+        <li>
+          <strong>Camera (<code>android.permission.CAMERA</code>):</strong>
+          Used strictly on-device when you scan a one-time pairing QR code. Camera frames are
+          processed ephemerally in device memory solely to decode the QR code and are never
+          recorded, stored, or transmitted externally.
+        </li>
+        <li>
+          <strong>Biometric Authentication (<code>android.permission.USE_BIOMETRIC</code>):</strong>
+          Handled exclusively on-device by the Android OS and hardware Keystore
+          (<code>StrongBox</code> / <code>TEE</code>) to authorize local pairing or
+          hardware-backed keys. Biometric templates or credentials are never accessible to or
+          transmitted by the App.
+        </li>
+        <li>
+          <strong>Network &amp; Encrypted Signaling (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>):</strong>
+          Used for encrypted local Wi-Fi, IPv6, or UDP peer-to-peer transfers and, where
+          supported, encrypted decentralized signaling relays (such as Nostr blind-mailbox
+          ciphertexts carrying only encrypted connection endpoints, never user files).
+        </li>
+        <li>
+          <strong>Foreground Services &amp; Notifications (<code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>POST_NOTIFICATIONS</code>, <code>WAKE_LOCK</code>):</strong>
+          Used only when initiated or enabled by the user to display an ongoing transfer or
+          standby notification with an immediate stop action so Android does not interrupt active
+          encrypted transfers or user-enabled standby listeners when the screen locks.
+        </li>
+        <li>
+          <strong>In-App Subscriptions (Google Play Billing):</strong>
+          Where optional Pro features or subscriptions are offered (such as
+          <strong>P2P File Sync Pro</strong>), payment transactions are processed solely by
+          Google Play Billing. We never receive or store your credit card, bank account, or
+          payment instrument details.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Optional Anonymous Diagnostics &amp; Third-Party Service Providers</h2>
+      <p>
+        Anonymous diagnostic telemetry is <strong>disabled by default (opt-in)</strong> and only
+        runs if you explicitly enable anonymous data sharing in the App&rsquo;s Settings
+        (<strong>Privacy &amp; Anonymous Diagnostics</strong>).
+      </p>
+      <p>
+        When enabled, non-personal technical diagnostic data (such as app version, Android OS
+        version, device model category, crash stack traces, performance traces, and
+        privacy-masked UI interaction events&mdash;never file contents, filenames, or pairing
+        secrets) is transmitted over HTTPS/TLS solely to fix crashes and improve reliability
+        using the following service providers:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Play Services &amp; Google Firebase</strong> (Crashlytics, Google
+          Analytics for Firebase, Firebase Performance Monitoring) &mdash;
+          <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>
+          and
+          <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase Privacy and Security</a>
+        </li>
+        <li>
+          <strong>Microsoft Clarity</strong> (with sensitive screens and user-data views masked)
+          &mdash;
+          <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">Microsoft Privacy Statement</a>
+        </li>
+        <li>
+          <strong>OpenTelemetry Diagnostics Endpoint</strong> (encrypted OTLP over HTTPS operated
+          by the Developer for performance and error diagnostics)
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Data Security, Retention &amp; Deletion Policy</h2>
+      <p>
+        <strong>Security:</strong> All optional diagnostic traffic is encrypted in transit via
+        HTTPS/TLS, and peer-to-peer file transfers use end-to-end encryption.
+      </p>
+      <p><strong>Retention &amp; Deletion:</strong></p>
+      <ul>
+        <li>
+          On-device preferences, pairing keys, and local data stay solely on your device and can
+          be deleted immediately at any time by revoking paired devices in-app, clearing App
+          storage in Android Settings, or uninstalling the App.
+        </li>
+        <li>
+          You can withdraw consent and stop diagnostic collection at any time by disabling the
+          toggle in <strong>Settings &rarr; Privacy &amp; Anonymous Diagnostics</strong>.
+        </li>
+        <li>
+          Anonymous crash and diagnostic logs contain no personal account identifiers and are
+          automatically purged under standard diagnostic retention schedules. To request deletion
+          of any associated diagnostic or support correspondence records, email
+          <a href="mailto:yarencheng@gmail.com">yarencheng@gmail.com</a>; requests are fulfilled
+          within 30 days.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>
+        The Apps are not directed to children under 13 (or the minimum applicable age in your
+        jurisdiction) and do not knowingly collect personal information from children. If you
+        believe a child has provided personal information via correspondence, please contact us
+        so we can promptly delete it.
       </p>
     </section>
 
     <section>
-      <h2>3. Optional Anonymous Diagnostics</h2>
+      <h2>7. Changes &amp; Contact Us</h2>
       <p>
-        Only when anonymous data sharing is enabled in the App, non-personal technical data
-        (such as app version, OS version, device type, crash logs, performance metrics, and
-        anonymous UI interaction events) may be sent over HTTPS (via Google Firebase,
-        Microsoft Clarity, and OpenTelemetry diagnostics) to fix bugs and improve stability.
-        You can turn off anonymous data sharing in the App at any time or uninstall the App.
+        Any updates to this Privacy Policy will be posted at
+        <a href="https://yarencheng.github.io/20261229_privacy_policy/">https://yarencheng.github.io/20261229_privacy_policy/</a>
+        with a revised effective date.
       </p>
-    </section>
-
-    <section>
-      <h2>4. Security &amp; Children</h2>
       <p>
-        Diagnostic traffic is encrypted via HTTPS and is never sold or shared for advertising.
-        The App is not directed to children under 13 and does not knowingly collect personal
-        information from children.
-      </p>
-    </section>
-
-    <section>
-      <h2>5. Changes &amp; Contact</h2>
-      <p>
-        Any updates will be posted on this page. For privacy questions, please use the contact
-        details provided on the App's store listing page.
+        If you have questions, feedback, or deletion requests regarding this Privacy Policy or
+        any App published by <strong>foreverforever</strong> (<strong>YA-JEN CHEN</strong>),
+        please contact us at
+        <a href="mailto:yarencheng@gmail.com">yarencheng@gmail.com</a>.
       </p>
     </section>
   </main>
