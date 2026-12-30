@@ -4,8 +4,14 @@
   --text: #1f2937;
   --muted: #6b7280;
   --border: #e5e7eb;
+  --card-bg: #f9fafb;
+  --link: #2563eb;
+  --link-hover: #1d4ed8;
+  --code-bg: #f3f4f6;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
 }
 
 *,
@@ -25,7 +31,7 @@ body {
 }
 
 main {
-  max-width: 640px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 36px 32px;
   background-color: var(--surface);
@@ -42,9 +48,23 @@ h1 {
 }
 
 .updated {
-  margin: 0 0 28px;
+  margin: 0 0 20px;
   font-size: 0.875rem;
   color: var(--muted);
+}
+
+.meta-card {
+  margin: 0 0 28px;
+  padding: 14px 18px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.meta-card p + p {
+  margin-top: 4px;
 }
 
 section + section {
@@ -54,14 +74,46 @@ section + section {
 }
 
 h2 {
-  margin: 0 0 8px;
-  font-size: 1.05rem;
+  margin: 0 0 10px;
+  font-size: 1.075rem;
   font-weight: 600;
   line-height: 1.35;
 }
 
 p {
   margin: 0;
+}
+
+p + p {
+  margin-top: 10px;
+}
+
+ul {
+  margin: 10px 0 0;
+  padding-left: 20px;
+}
+
+li + li {
+  margin-top: 6px;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+code {
+  padding: 1px 5px;
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background-color: var(--code-bg);
+  border-radius: 4px;
 }
 
 @media (max-width: 520px) {
@@ -71,6 +123,10 @@ p {
 
   main {
     padding: 24px 20px;
+  }
+
+  .meta-card {
+    padding: 12px 14px;
   }
 }
 
@@ -84,5 +140,10 @@ p {
     max-width: none;
     border: 0;
     padding: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
   }
 }
